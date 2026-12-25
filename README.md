@@ -23,7 +23,7 @@ pip install -r requirements.txt
 
 ## Data preparation
 
-Sample input datasets can be found in the `dataset` folder. We have uploaded the IOPS and PSM datasets as representative subsets for running experiments. The well pre-processed datasets can be obtained from <a href="https://github.com/decisionintelligence/TAB">TAB repo</a>.
+Sample input datasets can be found in the `dataset` folder. We have uploaded the IOPS dataset as representative subset for running experiments. The well pre-processed datasets can be obtained from <a href="https://github.com/decisionintelligence/TAB">TAB repo</a>.
 
 
 ## Checkpoints preparation
