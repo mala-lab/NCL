@@ -23,12 +23,12 @@ pip install -r requirements.txt
 
 ## Data preparation
 
-Sample input datasets can be found in the `dataset` folder. We have uploaded the IOPS and PSM datasets as representative subsets for running experiments. The well pre-processed datasets can be obtained from <a href="https://github.com/decisionintelligence/TAB">TAB repository</a>.
+Sample input datasets can be found in the `dataset` folder. We have uploaded the IOPS and PSM datasets as representative subsets for running experiments. The well pre-processed datasets can be obtained from <a href="https://github.com/decisionintelligence/TAB">TAB repo</a>.
 
 
 ## Checkpoints preparation
 
-We rely on the checkpoints provided by the <a href="https://github.com/decisionintelligence/TAB">TAB repository</a>, and we have uploaded the checkpoints for two representative pre-trained models (TMM and UniTS) to `ts_benchmark/baselines/pre_train/checkpoints`. Checkpoints for other models can be downloaded from their official code repositories.
+We rely on the checkpoints provided by the <a href="https://github.com/decisionintelligence/TAB">TAB repo</a>, and we have uploaded the checkpoints for two representative pre-trained models (TMM and UniTS) to `ts_benchmark/baselines/pre_train/checkpoints`. Checkpoints for other models can be downloaded from their official code repositories.
 
 ## Run Experiments
 
