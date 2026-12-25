@@ -74,4 +74,3 @@ We appreciate the following GitHub repositories for providing valuable code base
 - UniTS [\[repo\]](https://github.com/mims-harvard/UniTS)
 - TSPulse [\[repo\]](https://github.com/ibm-granite/granite-tsfm)
 - SEMPO [\[repo\]](https://github.com/mala-lab/SEMPO)
-- One-liner baeslines [\[repo\]](https://gitlab.kuleuven.be/m-group-campus-brugge/dtai_public/publications/iclr2026_timeseriesfoundationmodelsad/)
