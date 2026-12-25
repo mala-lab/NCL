@@ -63,6 +63,7 @@ If you find this repository useful, please cite our paper:
 We appreciate the following GitHub repositories for providing valuable code bases and efforts.
 
 - TAB [\[repo\]](https://github.com/decisionintelligence/TAB)
+- CoRA [\[repo\]](https://github.com/decisionintelligence/CoRA)
 - Aurora [\[repo\]](https://github.com/decisionintelligence/Aurora)
 - ROSE [\[repo\]](https://github.com/decisionintelligence/ROSE)
 - Time-MoE [\[repo\]](https://github.com/Time-MoE/Time-MoE)
